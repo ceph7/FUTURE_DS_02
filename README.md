@@ -114,7 +114,7 @@ The revenue churn rate (30.50%) exceeds the customer churn rate (26.58%), indica
 ## 👤 Author
 
 **Séraph Cephas ADZIMAH**
-IT Student (B2), Collège de Paris Supérieur Togo — Lomé, Togo
+IT Student 
 
 ---
 
