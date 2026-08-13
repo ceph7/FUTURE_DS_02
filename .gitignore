@@ -1,0 +1,10 @@
+task_2/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.hyper
+.DS_Store
+node_modules/
